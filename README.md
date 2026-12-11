@@ -123,12 +123,16 @@ Any issues, bugs, or feature requests are always welcome to be reported directly
 
 ### License
 
+- **Project license.** [GNU General Public License, version 3](LICENSE.txt).
+- **Required libWrapper module.** The manifest requires the separately installed [libWrapper module](https://github.com/ruipin/fvtt-lib-wrapper), licensed under the [GNU Lesser General Public License, version 3](https://github.com/ruipin/fvtt-lib-wrapper/blob/master/LICENSE).
+- **Foundry Virtual Tabletop.** The platform’s [End User License Agreement](https://foundryvtt.com/article/license/) includes the Limited License for Package Development.
+
+See **[Third-party notices](THIRD_PARTY_NOTICES.md)** for the upstream license references.
+
 - **[Theatre](https://gitlab.com/Ayanzo/theatre/)**: [GPLv3](https://gitlab.com/Ayanzo/theatre/-/blob/master/LICENSE.txt)
 - **[ffontsloader](https://github.com/MurDaD/ffontsloader/)**: [GPLv3](https://github.com/MurDaD/ffontsloader/blob/master/LICENSE)
 - **[webfontloader](https://github.com/typekit/webfontloader)**: [GPLv3](https://github.com/typekit/webfontloader/blob/master/LICENSE)
 - **[face-api.js](https://github.com/justadudewhohacks/face-api.js)**: [MIT](https://github.com/justadudewhohacks/face-api.js/blob/master/LICENSE)
-
-This package is under an [GPLv3](LICENSE) and the [Foundry Virtual Tabletop Limited License Agreement for module development](https://foundryvtt.com/article/license/).
 
 ### Credits/Contributors
 
